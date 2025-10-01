@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Feliz Aniversário, Mãe!</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Poppins:wght@400;600&display=swap');
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: #fce4ec; /* Rosa bem clarinho */
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+            overflow: hidden;
+            position: relative;
+        }
+
+        .card {
+            background-color: #fff;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+            padding: 40px;
+            text-align: center;
+            max-width: 600px;
+            position: relative;
+            z-index: 2;
+            animation: fadeInCard 2s ease-in-out;
+        }
+
+        @keyframes fadeInCard {
+            from {
+                opacity: 0;
+                transform: scale(0.8);
+            }
+            to {
+                opacity: 1;
+                transform: scale(1);
+            }
+        }
+
+        h1 {
+            font-family: 'Dancing Script', cursive;
+            font-size: 4em;
+            color: #e91e63; /* Rosa pink */
+            margin-bottom: 20px;
+        }
+
+        p {
+            font-size: 1.2em;
+            color: #555;
+            line-height: 1.6;
+            margin-bottom: 30px;
+        }
+
+        .signature {
+            font-family: 'Dancing Script', cursive;
+            font-size: 2em;
+            color: #e91e63;
+            margin-top: 40px;
+        }
+
+        .flower, .heart {
+            position: absolute;
+            font-size: 2em;
+            animation: float 6s ease-in-out infinite;
+            z-index: 1;
+        }
+
+        .flower {
+            color: #ff80ab; /* Rosa mais forte */
+        }
+
+        .heart {
+            color: #e91e63; /* Rosa pink */
+        }
+
+        /* Posicionamento dos elementos decorativos */
+        .flower1 { top: 10%; left: 5%; animation-delay: 0s; }
+        .heart1 { top: 20%; right: 10%; animation-delay: 1s; font-size: 1.5em; }
+        .flower2 { top: 70%; left: 15%; animation-delay: 2s; font-size: 2.5em; }
+        .heart2 { top: 80%; right: 20%; animation-delay: 3s; }
+        .flower3 { top: 40%; left: 80%; animation-delay: 4s; }
+        .heart3 { top: 5%; right: 40%; animation-delay: 0.5s; font-size: 2em; }
+        .flower4 { top: 90%; left: 50%; animation-delay: 1.5s; }
+        .heart4 { top: 50%; left: 10%; animation-delay: 2.5s; }
+
+        @keyframes float {
+            0% {
+                transform: translateY(0px);
+            }
+            50% {
+                transform: translateY(-20px);
+            }
+            100% {
+                transform: translateY(0px);
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="flower flower1">🌸</div>
+    <div class="heart heart1">❤️</div>
+    <div class="flower flower2">🌺</div>
+    <div class="heart heart2">💖</div>
+    <div class="flower flower3">🌷</div>
+    <div class="heart heart3">💕</div>
+    <div class="flower flower4">🌻</div>
+    <div class="heart heart4">💗</div>
+
+    <div class="card">
+        <h1>Feliz Aniversário, Mãe!</h1>
+        <p>
+            Mãe, hoje o dia é todo seu e o meu coração se enche de alegria e gratidão.
+            Obrigado por ser minha força, meu porto seguro e a minha maior inspiração.
+            Que o seu dia seja tão lindo e radiante quanto a sua alma. Que a felicidade
+            transborde, que a saúde seja plena e que o amor que você espalha pelo mundo
+            retorne para você em dobro.
+        </p>
+        <p>
+            Você é a flor mais linda do meu jardim e o maior presente que a vida me deu.
+        </p>
+        <div class="signature">Com todo o meu amor,</div>
+        <div class="signature">João</div>
+    </div>
+
+    <audio autoplay loop>
+        <source src="URL_DA_MUSICA.mp3" type="audio/mpeg">
+        Seu navegador não suporta o elemento de áudio.
+    </audio>
+
+</body>
+  </html>
